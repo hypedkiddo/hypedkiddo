@@ -2,188 +2,118 @@
   <img src="banner.svg" width="100%" alt="Naren Lakamannaavr - Product Engineering, 3D, GenAI and Cloud" />
 </p>
 
-# 👋 Hi, I'm Naren
+# 👋 Hi, I'm Naren Lakamannavar
 
-### I Build. I Code. I Create. I Lift. 
+### I Build. I Code. I Learn. I Evolve. 🚀
 
-**Product Engineering • 3D & Visualization • GenAI • Cloud**
+**Backend Engineering • .NET • Microsoft Azure • Full-Stack Development**
 
-I enjoy turning ideas into products by bringing together **engineering, visualization, cloud and emerging technologies**.
+I'm a Software Engineer at **Infosys**, passionate about building reliable backend applications, exploring cloud technologies and solving real-world engineering problems.
 
-From **idea → requirements → architecture → code → product**.
+Currently working with **C#, ASP.NET Core, SQL Server and Microsoft Azure**, while continuously expanding my knowledge of modern application development and DevOps.
 
-When I'm not building software, I'm probably looking for the next trail to cover. 🏍️
+From **idea → design → development → deployment → continuous improvement**.
 
 ---
 
 ## 🚀 What I Do
 
-### 🧩 Product Engineering
+### ⚙️ Backend Engineering
 
-Turning ideas into products — from **requirements and architecture to development, testing and delivery**.
+Building backend applications and RESTful APIs using **C#, ASP.NET Core and SQL Server**.
 
-### 🎨 3D & Visualization
+Interested in writing maintainable code, designing reliable services, debugging production issues and understanding system architecture.
 
-Building interactive and immersive experiences with **3D, real-time rendering, AR/VR/MR and visualization technologies**.
+### 🌐 Full-Stack Development
 
-### 🤖 Generative AI
+Building interactive web applications using **React, JavaScript, Node.js and Express**.
 
-Exploring how **GenAI and AI agents** can improve products, engineering workflows and user experiences.
+Enjoy working across frontend and backend layers to understand how complete applications come together.
 
-### ☁️ Cloud Engineering
+### ☁️ Cloud & DevOps
 
-Designing and building **scalable cloud-native solutions**, with a focus on automation, serverless architectures and distributed systems.
+Working with **Microsoft Azure and Azure DevOps**.
 
-### 🧪 Engineering & Automation
+Exploring cloud services, application monitoring, CI/CD pipelines, deployment workflows and infrastructure automation.
 
-Building reliable software through **automated testing, CI/CD, developer tooling and engineering best practices**.
+### 🗄️ Database Engineering
+
+Working with relational and NoSQL databases, including **SQL Server, PostgreSQL and MongoDB**.
+
+Interested in database design, SQL queries, data integrity and performance optimization.
 
 ---
 
 ## 🔭 Currently Exploring
 
-🤖 **GenAI & AI Agents**
-Building practical AI-powered workflows and exploring how autonomous agents can solve real engineering and product problems.
+🐳 **Docker & Containerization**
 
-🎨 **AI + 3D**
-Exploring how Generative AI can transform **3D content creation, visualization and interactive experiences**.
+Learning how to package applications into containers, manage images and orchestrate multi-container environments.
 
-⚡ **Developer Productivity**
-Using AI and automation to improve **development, testing, documentation and delivery**.
+☁️ **Cloud & DevOps**
 
-☁️ **Cloud-Native Architecture**
-Exploring scalable, resilient and automated solutions using modern cloud technologies.
+Deepening my understanding of Azure, CI/CD pipelines, deployment automation and cloud infrastructure.
+
+⚡ **Backend Architecture**
+
+Exploring API design, application architecture, scalability, exception handling and system design fundamentals.
+
+🧠 **Problem Solving**
+
+Practicing Data Structures and Algorithms to strengthen my problem-solving and analytical skills.
 
 ---
 
 ## 🛠️ Technology Universe
 
-### 🧩 Product & Engineering
-
-<p>
-  <img src="https://img.shields.io/badge/Product_Management-6B46C1?style=flat-square&logo=producthunt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Product_Engineering-2563EB?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Requirements_Engineering-475569?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Architecture-334155?style=flat-square"/>
-</p>
-
-### 💻 Languages
+### 💻 Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
 </p>
 
-### 🌐 Application Development
+### ⚙️ Backend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square"/>
 </p>
 
-### 🎨 3D & Visualization
+### 🌐 Frontend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Unreal_Engine-313131?style=flat-square&logo=unrealengine&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Web_3D-0F172A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AR%2FVR%2FMR-7C3AED?style=flat-square"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
 </p>
 
-### ☁️ Cloud & Infrastructure
+### ☁️ Cloud & DevOps
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
-  <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CloudFront-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&logo=amazonapigateway&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQS-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white"/>
-</p>
-
-<p>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 </p>
 
-### 🧪 Testing & Quality
+### 🗄️ Databases
 
 <p>
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white"/>
-  <img src="https://img.shields.io/badge/E2E_Testing-475569?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Test_Automation-475569?style=flat-square"/>
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 </p>
 
-### 🤖 AI
+### 🔧 Development Tools & Practices
 
 <p>
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AI--assisted_Development-0F766E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AI_Automation-0F766E?style=flat-square"/>
-</p>
-
----
-
-## 💭 Engineering Philosophy
-
-> **Good engineering solves the problem.
-> Great product engineering solves the right problem.**
-
-I believe great products happen when **technology, user experience and product thinking** come together.
-
-I enjoy understanding the **why** behind a problem, simplifying complexity and turning ideas into experiences people actually want to use.
-
----
-
-## 🏍️ Beyond Code
-
-When I'm not building software, I'm usually looking for the next road or trail to explore.
-
-**Code on weekdays.
-Chase roads on weekends.**
-
-🏍️ **Ride • Explore • Repeat**
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rohankad&show_icons=true&theme=transparent&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohankad&layout=compact&theme=transparent&hide_border=true" height="170"/>
-</p>
-
----
-
-## 🤝 Let's Connect
-
-Interested in **Product Engineering, 3D, GenAI, Cloud, Visualization** — or just motorcycles?
-
-Feel free to connect.
-
-<p align="center">
-  <a href="https://in.linkedin.com/in/rohankad">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<h3 align="center">
-
-💻 Build. 🚀 Ship. 🤖 Experiment. 🎨 Create. 🏍️ Ride.
-
-</h3>
+  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?
