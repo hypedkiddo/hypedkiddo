@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Rohan Kadolkar - Product Engineering, 3D, GenAI and Cloud" />
+  <img src="banner.svg" width="100%" alt="Naren Lakamannaavr - Product Engineering, 3D, GenAI and Cloud" />
 </p>
 
-# 👋 Hi, I'm Rohan
+# 👋 Hi, I'm Naren
 
-### I Build. I Code. I Create. I Ride. 🏍️
+### I Build. I Code. I Create. I Lift. 
 
 **Product Engineering • 3D & Visualization • GenAI • Cloud**
 
